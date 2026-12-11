@@ -1,0 +1,221 @@
+{
+  "hardware": {
+    "processing": {
+      "cpu_model": [
+        "AMD Ryzen 7 7700 processor"
+      ],
+      "cpu_core_count": [
+        "8 processor cores"
+      ],
+      "cpu_thread_count": [
+        "16 processor threads"
+      ],
+      "cpu_base_frequency": [
+        "3.8 GHz base processor frequency"
+      ],
+      "cpu_max_boost_frequency": [
+        "Up to 5.3 GHz maximum boost frequency"
+      ],
+      "cpu_socket": [
+        "AM5 processor socket"
+      ],
+      "motherboard_chipset": [
+        "B650 motherboard chipset",
+        "Motherboard includes UEFI firmware"
+      ]
+    },
+    "memory": {
+      "processor_cache_capacity": [
+        "32 MB L3 processor cache"
+      ],
+      "system_memory_capacity": [],
+      "memory_data_rate": [
+        "6000 MT/s memory data rate"
+      ],
+      "memory_module_configuration": [
+        "Two 16 GB memory modules"
+      ],
+      "available_memory_slots": [
+        "Two unused memory slots"
+      ],
+      "maximum_memory_capacity": []
+    },
+    "storage": {
+      "storage_device_capacity": [
+        "1 TB NVMe solid-state drive"
+      ],
+      "storage_interface": [
+        "PCI Express 4.0 x4 storage interface"
+      ],
+      "storage_read_speed": [
+        "Up to 5,000 MB/s sequential read speed"
+      ],
+      "available_storage_slots": [
+        "One unused M.2 storage slot"
+      ],
+      "storage_bay_count": [
+        "Two 2.5-inch SATA drive bays"
+      ]
+    },
+    "display_graphics": {
+      "graphics_card_model": [
+        "NVIDIA GeForce RTX 4070 graphics card"
+      ],
+      "graphics_memory_capacity": [
+        "12 GB GDDR6X graphics memory"
+      ],
+      "graphics_video_output": [
+        "Three DisplayPort 1.4a outputs on graphics card",
+        "One HDMI 2.1 output on graphics card"
+      ],
+      "monitor_diagonal": [
+        "27-inch monitor diagonal"
+      ],
+      "monitor_resolution": [],
+      "monitor_refresh_rate": [
+        "165 Hz maximum monitor refresh rate"
+      ],
+      "monitor_response_time": [],
+      "monitor_brightness": [],
+      "monitor_color_coverage": [
+        "99% sRGB color coverage"
+      ],
+      "monitor_video_input": [
+        "Two HDMI 2.0 monitor inputs",
+        "One DisplayPort 1.4 monitor input"
+      ],
+      "monitor_mounting_pattern": [],
+      "monitor_panel_type": [
+        "IPS monitor panel"
+      ],
+      "product_warranty_term": []
+    },
+    "input_devices": {
+      "keyboard_format": [
+        "USB-A wired keyboard connection"
+      ],
+      "keyboard_switch_type": [],
+      "keyboard_lighting": [],
+      "mouse_sensor_type": [
+        "Optical mouse sensor",
+        "USB-A wired mouse connection"
+      ],
+      "mouse_sensitivity": [
+        "Up to 26,000 DPI mouse sensitivity"
+      ],
+      "mouse_programmable_buttons": [
+        "Eight programmable mouse buttons"
+      ]
+    },
+    "audio_devices": {
+      "headset_type_and_driver_size": [],
+      "microphone_type": [
+        "3.5 mm microphone and headphone jacks"
+      ],
+      "speaker_configuration": [],
+      "speaker_output_power": [
+        "10 W total speaker output power"
+      ]
+    },
+    "power_cooling": {
+      "power_supply_capacity": [
+        "One USB-C 20 Gb/s port on rear panel",
+        "750 W power supply capacity"
+      ],
+      "power_supply_efficiency": [
+        "80 PLUS Gold power supply efficiency rating"
+      ],
+      "case_fan_configuration": [
+        "Three 120 mm case fans included"
+      ],
+      "cooling_solution": [
+        "100 × 100 mm VESA mounting pattern",
+        "Two USB-A 10 Gb/s ports on front panel",
+        "Four USB-A 5 Gb/s ports on rear panel",
+        "240 mm liquid CPU cooler",
+        "Two-year limited desktop warranty"
+      ],
+      "case_dimensions": [
+        "Mid-tower case dimensions: 460 × 215 × 450 mm"
+      ]
+    }
+  },
+  "connectivity": {
+    "wired_networking": {
+      "ethernet_port_speed": [
+        "2.5 Gb/s Ethernet port"
+      ],
+      "other_wired_networking": []
+    },
+    "wireless_networking": {
+      "wifi_standard": [
+        "Wi-Fi 6E wireless networking"
+      ],
+      "bluetooth_version": [
+        "Bluetooth 5.3 radio"
+      ]
+    },
+    "peripheral_connections": {
+      "keyboard_connection": [],
+      "mouse_connection": [],
+      "usb_port_count_front": [],
+      "usb_port_count_rear": [],
+      "usb_c_port": [],
+      "audio_jacks": [],
+      "other_peripheral_connection": []
+    }
+  },
+  "software": {
+    "operating_system": {
+      "operating_system_name": [
+        "32 GB DDR5 system memory",
+        "128 GB maximum supported memory",
+        "2560 × 1440 monitor resolution",
+        "Windows 11 Pro preinstalled"
+      ],
+      "other_operating_system_fact": [
+        "1 ms stated monitor response time",
+        "350 cd/m² monitor brightness"
+      ]
+    },
+    "drivers_firmware": {
+      "firmware_fact": [
+        "Full-size 104-key mechanical keyboard",
+        "Per-key RGB keyboard lighting"
+      ],
+      "driver_fact": []
+    },
+    "applications_permissions": {
+      "application_fact": [],
+      "permission_fact": []
+    }
+  },
+  "operations": {
+    "troubleshooting": {
+      "symptom": [],
+      "diagnostic_or_repair_step": [
+        "Linear red mechanical keyboard switches",
+        "Closed-back headset with 50 mm drivers",
+        "Detachable boom microphone",
+        "Two-channel desktop speakers",
+        "Three-year limited monitor warranty"
+      ]
+    },
+    "maintenance_safety": {
+      "maintenance_task": [],
+      "safety_guidance": []
+    },
+    "performance_compatibility": {
+      "performance_fact": [],
+      "compatibility_fact": []
+    },
+    "upgrade_planning": {
+      "planned_upgrade": [],
+      "upgrade_constraint": []
+    },
+    "general_reference": {
+      "general_system_fact": [],
+      "general_product_fact": []
+    }
+  }
+}

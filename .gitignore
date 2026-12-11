@@ -1,0 +1,23 @@
+# Local model assets
+*.litertlm
+*.gguf
+*.ggml
+*.onnx
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.tflite
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# Local credentials and environment configuration
+.env
+.env.*
+!.env.example
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db

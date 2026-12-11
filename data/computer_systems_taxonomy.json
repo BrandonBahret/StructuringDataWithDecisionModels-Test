@@ -1,0 +1,188 @@
+{
+  "name": "computer_systems_facts",
+  "categories": {
+    "hardware": {
+      "description": "Facts about physical computer components and attached devices, including their identity, configuration, capacities, rated speeds, and specifications. This includes CPU performance specifications, supported memory limits, storage interfaces and speeds, graphics and monitor characteristics, and audio, power, cooling, and case details. Use the component’s hardware subcategory for intrinsic specifications even when a fact contains words such as speed, performance, capacity, or compatibility. Use connectivity for network links and general-purpose peripheral connection methods; use it for a video connector only when the fact is about a general-purpose port rather than a graphics-card output or monitor input.",
+      "subcategories": {
+        "processing": {
+          "description": "CPU and motherboard processing specifications: processor model, core and thread counts, base and boost clock rates, CPU socket, and chipset. These are hardware specifications even when phrased as performance or speed. Do not use for Ethernet or general-purpose I/O ports on a motherboard.",
+          "labels": {
+            "cpu_model": "Processor manufacturer and model name",
+            "cpu_core_count": "Number of CPU cores",
+            "cpu_thread_count": "Number of processor threads",
+            "cpu_base_frequency": "Base CPU clock frequency",
+            "cpu_max_boost_frequency": "Maximum boost CPU clock frequency",
+            "cpu_socket": "CPU socket type",
+            "motherboard_chipset": "Motherboard chipset model"
+          }
+        },
+        "memory": {
+          "description": "CPU cache, installed RAM, memory modules and data rate, available memory slots, and maximum supported memory capacity. Cache and memory capacities or limits remain hardware specifications, not general system reference or operations compatibility facts.",
+          "labels": {
+            "processor_cache_capacity": "CPU cache capacity",
+            "system_memory_capacity": "Installed system RAM capacity",
+            "memory_data_rate": "Memory data rate or speed",
+            "memory_module_configuration": "Number and capacity of memory modules",
+            "available_memory_slots": "Unused memory slots available",
+            "maximum_memory_capacity": "Maximum supported system memory"
+          }
+        },
+        "storage": {
+          "description": "Persistent storage devices and storage-specific capacity, interface/bus (including SATA, NVMe, and PCI Express lanes), read speed, bays, and unused drive slots. A PCIe storage interface is a storage specification, not a peripheral connection.",
+          "labels": {
+            "storage_device_capacity": "Storage device type and capacity",
+            "storage_interface": "The bus or interface used by a storage device, including NVMe/PCI Express or SATA. This is a storage specification, not a general-purpose peripheral port.",
+            "storage_read_speed": "Storage read performance",
+            "available_storage_slots": "Unused storage slots",
+            "storage_bay_count": "Storage bay count"
+          }
+        },
+        "display_graphics": {
+          "description": "Graphics cards and their dedicated video outputs, plus monitor characteristics and inputs: size, panel technology, resolution, refresh rate, response time, brightness, color coverage, input connectors, and mounting. Dedicated DisplayPort/HDMI outputs on a graphics card and inputs on a monitor stay here. Warranty duration for the computer or display also stays here.",
+          "labels": {
+            "graphics_card_model": "Graphics card model",
+            "graphics_memory_capacity": "Graphics memory type and capacity",
+            "graphics_video_output": "Dedicated video output connectors provided by a graphics card, such as its DisplayPort or HDMI outputs. These remain graphics hardware facts, not general peripheral connections.",
+            "monitor_diagonal": "Monitor diagonal size",
+            "monitor_resolution": "Monitor resolution",
+            "monitor_refresh_rate": "Maximum monitor refresh rate",
+            "monitor_response_time": "Stated monitor response time",
+            "monitor_brightness": "Monitor brightness",
+            "monitor_color_coverage": "Monitor color gamut coverage",
+            "monitor_video_input": "Video input connectors on a monitor, such as HDMI or DisplayPort inputs. These remain monitor specifications, not general peripheral connections.",
+            "monitor_mounting_pattern": "Monitor mounting pattern",
+            "monitor_panel_type": "Monitor panel technology",
+            "product_warranty_term": "Warranty duration or terms for the computer or display, including a desktop system warranty. Keep this hardware/product fact here rather than under operations/general_reference."
+          }
+        },
+        "input_devices": {
+          "description": "Characteristics of keyboard and mouse devices themselves: keyboard size/key count, switch type and lighting; mouse sensor, sensitivity and programmable buttons. How either device connects to the computer belongs under connectivity/peripheral_connections.",
+          "labels": {
+            "keyboard_format": "Keyboard physical size or number of keys; not the keyboard connection type.",
+            "keyboard_switch_type": "Keyboard key-switch mechanism or feel, such as linear red switches; not the keyboard connection type.",
+            "keyboard_lighting": "Keyboard lighting features",
+            "mouse_sensor_type": "Mouse tracking sensor technology, such as optical; not how the mouse connects.",
+            "mouse_sensitivity": "Maximum mouse sensitivity",
+            "mouse_programmable_buttons": "Number of programmable mouse buttons"
+          }
+        },
+        "audio_devices": {
+          "description": "Audio equipment and its capabilities: headset construction and driver size, microphone type/features, speaker channel configuration and output power. A computer audio jack is a connector, not an audio device, and belongs under connectivity/peripheral_connections/audio_jacks.",
+          "labels": {
+            "headset_type_and_driver_size": "Headset construction and driver size",
+            "microphone_type": "Microphone technology or an integrated microphone feature. A computer’s physical 3.5 mm microphone/headphone jack is a port and belongs under connectivity/peripheral_connections/audio_jacks.",
+            "speaker_configuration": "Speaker channel configuration",
+            "speaker_output_power": "Speaker output power"
+          }
+        },
+        "power_cooling": {
+          "description": "Power supply ratings, cooling equipment, included case fans, and computer case form factor or dimensions. Do not use for unrelated ports merely because they are mounted on the case.",
+          "labels": {
+            "power_supply_capacity": "Power supply rated capacity",
+            "power_supply_efficiency": "Power supply efficiency certification",
+            "case_fan_configuration": "Included case fans",
+            "cooling_solution": "CPU or system cooling solution",
+            "case_dimensions": "Computer case form factor or dimensions"
+          }
+        }
+      }
+    },
+    "connectivity": {
+      "description": "Network links and general-purpose connections to peripherals: Ethernet and wireless networking, USB ports, keyboard/mouse connection methods, and audio jacks. Choose this for network capability or how a peripheral connects. Dedicated graphics-card video outputs and monitor video inputs belong to hardware/display_graphics; storage buses and drive interfaces belong to hardware/storage, even when described as ports, lanes, or link speeds.",
+      "subcategories": {
+        "wired_networking": {
+          "description": "Ethernet and other wired network links, including the speed of a network port. Do not classify Ethernet as a motherboard chipset.",
+          "labels": {
+            "ethernet_port_speed": "Link speed of a wired Ethernet network port, not the motherboard chipset model.",
+            "other_wired_networking": "Other wired network capability"
+          }
+        },
+        "wireless_networking": {
+          "description": "Wireless network and radio capabilities, including Wi-Fi standards and Bluetooth version.",
+          "labels": {
+            "wifi_standard": "Wi-Fi generation or standard",
+            "bluetooth_version": "Bluetooth version or capability"
+          }
+        },
+        "peripheral_connections": {
+          "description": "General-purpose peripheral ports, audio jacks, and connection methods: USB port counts/speeds, USB-C, keyboard/mouse connections, and audio jacks. Do not place dedicated graphics-card video outputs, monitor video inputs, or storage interfaces here; those belong to their hardware subcategories.",
+          "labels": {
+            "keyboard_connection": "How a keyboard connects to the computer (for example USB-A wired); not keyboard size, key count, or switch type.",
+            "mouse_connection": "How a mouse connects to the computer (for example USB-A wired); not its sensor type or sensitivity.",
+            "usb_port_count_front": "Number and data speed of USB ports on the computer front panel; classify as connectivity regardless of the case location.",
+            "usb_port_count_rear": "Number and data speed of USB ports on the computer rear panel; classify as connectivity regardless of the case location.",
+            "usb_c_port": "USB-C connector specification, data rate, and location; this is a peripheral port, not a storage interface.",
+            "audio_jacks": "Physical audio connectors and their functions, such as 3.5 mm microphone/headphone jacks; not microphone hardware or headset construction.",
+            "other_peripheral_connection": "Other peripheral connection"
+          }
+        }
+      }
+    },
+    "software": {
+      "description": "Operating systems, drivers, applications, permissions, and firmware. Firmware includes BIOS/UEFI and motherboard firmware even when the fact mentions a motherboard or its setup interface.",
+      "subcategories": {
+        "operating_system": {
+          "description": "Operating systems installed on the computer",
+          "labels": {
+            "operating_system_name": "Installed operating system",
+            "other_operating_system_fact": "Other operating system fact"
+          }
+        },
+        "drivers_firmware": {
+          "description": "Hardware drivers and device or motherboard firmware, including BIOS/UEFI presence or version. A motherboard reference does not make firmware a chipset fact.",
+          "labels": {
+            "firmware_fact": "Presence, type, or version of firmware, including motherboard UEFI/BIOS; classify the firmware fact here even when the motherboard is named.",
+            "driver_fact": "Hardware driver presence or version"
+          }
+        },
+        "applications_permissions": {
+          "description": "Applications, their configuration, and access permissions",
+          "labels": {
+            "application_fact": "Application name or configuration",
+            "permission_fact": "Application or system permission"
+          }
+        }
+      }
+    },
+    "operations": {
+      "description": "Actions, symptoms, diagnoses, maintenance, safety, planned changes, and system-level workload outcomes or compatibility limits. Use operations when the fact describes what the system does in use, a problem or action, a planned change, or a cross-component compatibility constraint. Do not use operations for a component’s own model, physical characteristic, rated specification, capacity, clock, interface, or speed; those remain under hardware. Warranty terms are product/component facts under hardware/display_graphics/product_warranty_term.",
+      "subcategories": {
+        "troubleshooting": {
+          "description": "Symptoms, diagnosis, faults, and repair steps",
+          "labels": {
+            "symptom": "Reported symptom or fault",
+            "diagnostic_or_repair_step": "Diagnostic or repair information"
+          }
+        },
+        "maintenance_safety": {
+          "description": "Cleaning, safe handling, and preventive care",
+          "labels": {
+            "maintenance_task": "Maintenance task or schedule",
+            "safety_guidance": "Safety or handling guidance"
+          }
+        },
+        "performance_compatibility": {
+          "description": "System-level workload outcomes (for example, how quickly a workload runs) and cross-component support or compatibility limits. Do not use for intrinsic component specifications such as CPU clocks, core/thread counts, storage read speed, power supply ratings, or maximum supported RAM; those belong under hardware.",
+          "labels": {
+            "performance_fact": "A system-level workload outcome or observed performance characteristic, not a component’s rated clock, read speed, capacity, or power specification.",
+            "compatibility_fact": "A cross-component or system-level compatibility/support limit, not a component’s own maximum rated capacity or feature specification."
+          }
+        },
+        "upgrade_planning": {
+          "description": "Planned purchases, replacements, and configuration changes",
+          "labels": {
+            "planned_upgrade": "Planned upgrade or replacement",
+            "upgrade_constraint": "Upgrade constraint"
+          }
+        },
+        "general_reference": {
+          "description": "System-wide reference facts and general product facts that do not describe a specific component specification, connection, software item, operation, or planned change. Do not use for warranty terms; classify a computer or display warranty under hardware/display_graphics/product_warranty_term.",
+          "labels": {
+            "general_system_fact": "General reference fact",
+            "general_product_fact": "General product context that is not a component specification or warranty term; use the specific hardware label when a product fact gives a component’s model, capability, or rating."
+          }
+        }
+      }
+    }
+  }
+}
