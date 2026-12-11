@@ -46,3 +46,5 @@ Launch the desktop interface with:
 ```powershell
 python structure_gui.py
 ```
+
+The comparison is published on GitHub Pages at <https://BrandonBahret.github.io/StructuringDataWithDecisionModels-Test/model_comparison.html>.
