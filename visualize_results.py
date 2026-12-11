@@ -1003,7 +1003,7 @@ def render_method(tax: list[dict[str, Any]], n_facts: int, runs: dict | None = N
 <div class="mhead"><span class="mnum">3</span><h3>Writing the rules</h3></div>
 <div class="split rules"><div>
 <ol class="recipe">
-<li><h4>Think in questions, not folders</h4><p>Every level of the taxonomy becomes one multiple-choice question: which category, then which subcategory, then which label. Each question needs between 2 and 26 options, and 4 to 8 is the comfortable range.</p></li>
+<li><h4>Think in questions, not folders</h4><p>Every level of the taxonomy becomes one multiple-choice question: which category, then which subcategory, then which label.</p></li>
 <li><h4>Make options mutually exclusive</h4><p>If a fact could honestly go in two places, the model will split between them. Move one option, or merge the two.</p></li>
 <li><h4>Say what belongs, and what does not</h4><p>A description is the rule the model reads. State what goes in, then name the nearest lookalike and where that one goes instead.</p></li>
 <li><h4>Name keys so they read as answers</h4><p>The key is exactly what the model returns, so use specific snake_case names like <code>ethernet_port_speed</code>, not <code>speed</code>.</p></li>
@@ -1027,13 +1027,13 @@ def render_method(tax: list[dict[str, Any]], n_facts: int, runs: dict | None = N
     "other_wired_networking": "Other cabled facts: ports, cables."
   }
 }</pre></div>
-<p class="mnote after">The stronger version tells the model where Wi-Fi goes, gives each label a clear job, and leaves room for facts that fit neither label. The code enforces the 2 to 26 option limits before it asks the model anything, so a malformed taxonomy fails fast.</p>
+<p class="mnote after">The stronger version tells the model where Wi-Fi goes, gives each label a clear job, and leaves room for facts that fit neither label.</p>
 </div></div>
 </div>
 
 <div class="msec" id="m-flow">
 <div class="mhead"><span class="mnum">4</span><h3>Fit data to your schema</h3></div>
-<div class="split flow"><div class="sl"><p class="mnote">Rather than asking the model to write out a whole record, the pipeline asks three short multiple-choice questions in a row. Each answer narrows the options for the next, so the model never faces more than a handful of choices at once.</p><div class="walk">
+<div class="split flow"><div class="sl"><p class="mnote">Rather than asking the model to write out a whole record, the pipeline asks three short multiple-choice questions in a row. Each answer narrows the options for the next.</p><div class="walk">
 <div class="wstep"><div class="wn">Q1</div><div class="wbody"><h4>Which category?</h4><p>Options: every top-level key (<code>hardware</code>, <code>connectivity</code>, <code>software</code>, <code>operations</code>) with its description.</p><p class="pick">Best answer for &ldquo;2.5 Gb/s Ethernet port&rdquo;: <code>connectivity</code></p></div></div>
 <div class="wstep"><div class="wn">Q2</div><div class="wbody"><h4>Which subcategory, inside that category?</h4><p>Options: only the subcategories of <code>connectivity</code>: <code>wired_networking</code>, <code>wireless_networking</code>, <code>peripheral_connections</code>.</p><p class="pick">Best answer: <code>wired_networking</code></p></div></div>
 <div class="wstep"><div class="wn">Q3</div><div class="wbody"><h4>Which label, inside that subcategory?</h4><p>Options: only the labels of <code>wired_networking</code>: <code>ethernet_port_speed</code>, <code>other_wired_networking</code>.</p><p class="pick">Best answer: <code>ethernet_port_speed</code></p></div></div>
@@ -1094,7 +1094,7 @@ print(structured)</pre></div>
 <li><b>A fact keeps landing in the wrong place?</b> Read the descriptions of the right and wrong options side by side. Add the rule that separates them to one or both.</li>
 <li><b>Two labels you can never tell apart?</b> Merge them, or move one so they no longer share a parent.</li>
 <li><b>Facts that fit nowhere?</b> Add an &ldquo;other&rdquo; label to that subcategory. An honest catch-all is better than a forced wrong answer.</li>
-<li><b>Too many options?</b> Add a level. Questions with 4 to 8 options are much easier than ones with 26.</li>
+<li><b>Too many options?</b> Add a level to group related choices.</li>
 </ul></div><div class="mcard"><h4 class="sub">Where else this fits</h4>
 <p>The same pattern works anywhere messy text must land in known fields: support tickets, invoices and receipts, clinical or field notes, product catalogs, log triage. Decision models answer in one pass and return nothing that needs parsing or repair. They also expose a probability for every option, so low-confidence items can be routed to a person instead of being filed silently.</p></div></div>
 </section>"""
