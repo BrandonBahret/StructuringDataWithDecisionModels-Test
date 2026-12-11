@@ -1089,14 +1089,6 @@ print(structured)</pre></div>
 }</pre></div>
 </div></div>
 </div>
-<div class="split tune"><div class="mcard"><h4 class="sub">Tuning the schema</h4>
-<ul>
-<li><b>A fact keeps landing in the wrong place?</b> Read the descriptions of the right and wrong options side by side. Add the rule that separates them to one or both.</li>
-<li><b>Two labels you can never tell apart?</b> Merge them, or move one so they no longer share a parent.</li>
-<li><b>Facts that fit nowhere?</b> Add an &ldquo;other&rdquo; label to that subcategory. An honest catch-all is better than a forced wrong answer.</li>
-<li><b>Too many options?</b> Add a level to group related choices.</li>
-</ul></div><div class="mcard"><h4 class="sub">Where else this fits</h4>
-<p>The same pattern works anywhere messy text must land in known fields: support tickets, invoices and receipts, clinical or field notes, product catalogs, log triage. Decision models answer in one pass and return nothing that needs parsing or repair. They also expose a probability for every option, so low-confidence items can be routed to a person instead of being filed silently.</p></div></div>
 </section>"""
     trace, note = miss_trace(runs or {}, ref or {}, version)
     html = html.replace("__MISS__", trace).replace("__MISSN__", note)
